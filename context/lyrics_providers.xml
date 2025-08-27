@@ -282,6 +282,12 @@
     </exclude>
     <invalidIndicator value="We couldn't find that page."/>
   </provider>
+  <provider name="lyricstranslate.com" charset="utf-8" url="https://lyricstranslate.com/en/{artist}-{title}-lyrics">
+    <urlFormat replace=" _@;\/&quot;'()[]" with="-"/>
+    <urlFormat replace="?" with=""/>
+    <extract>
+      <item begin="&lt;div class=&quot;ltf&quot;&gt;" end="&lt;div id=&quot;song-footer&quot; class=&quot;lt_font_default&quot;&gt;">
+  </provider>
   <provider name="songlyrics.com" charset="utf-8" url="https://www.songlyrics.com/{artist}/{title}-lyrics/">
     <urlFormat replace=" ._@,;&amp;\/&quot;" with="-"/>
     <urlFormat replace="'" with="_"/>
